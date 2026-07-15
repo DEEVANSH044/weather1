@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    width: 350px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+#container h1 {
+    margin-bottom: 20px;
+    color: #333;
+    text-transform: capitalize;
+}
+
+#cityname {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #4facfe;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+#cityname:focus {
+    border-color: #0077ff;
+}
+
+#search-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0077ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search-btn:hover {
+    background: #005fd1;
+}
+
+#output {
+    width: 350px;
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+#output div {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+#city {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#countrycode {
+    font-size: 18px;
+    color: #666;
+}
+
+#temp {
+    font-size: 42px;
+    font-weight: bold;
+    color: #ff5722;
+}
+
+#wdesc {
+    text-transform: capitalize;
+    color: #0077ff;
+    font-weight: 600;
+}
+
+#wind,
+#wspeed {
+    color: #555;
+}
+
+.hidden {
+    display: none;
+}
